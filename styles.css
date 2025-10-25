@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e4e4e4;
+  font-family: sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form {
+  border-radius: 2vh;
+  box-shadow: #fff 3px 3px 9px;
+  padding: 3vh;
+  border: solid 1px #000;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 40vh;
+  justify-content: space-evenly;
+}
+
+.form h2, h3{
+  text-align: center;
+}
+
+.form input {
+  border: none;
+  text-align: center;
+  margin: 2vh;
+}
+
+.entrada {
+  border-bottom: solid 2px #000;
+  margin-bottom: 20px;
+}
+
+.salida{
+  text-align: center;
+}
